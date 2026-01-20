@@ -6,6 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
+hello-world_copy = "48pySCSkY8fQHiCw3pCnqXcvBW4W7ETvFz76Fooqk84Z"
 hello_world = "DXYtppVnfjZ7CDgCYhiPoqFgPhTiCkcHRrwukmUPcqLQ"
 
 [registry]
