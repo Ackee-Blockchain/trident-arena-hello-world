@@ -1,7 +1,18 @@
-.anchor
-.DS_Store
-target
+# Cargo
+target/
 **/*.rs.bk
-node_modules
-test-ledger
-.yarn
+
+# Solana
+test-ledger/
+.anchor/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
