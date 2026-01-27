@@ -1,0 +1,148 @@
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+  color: #f8fafc;
+}
+
+main {
+  padding-top: 20px;
+  min-height: calc(100vh - 70px); /* Account for navigation height */
+}
+
+/* Global button styles */
+button {
+  font-family: inherit;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* Focus styles for accessibility */
+*:focus {
+  outline: 2px solid #fbbf24;
+  outline-offset: 2px;
+}
+
+/* Loading animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.loading {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Page transitions */
+.page-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms, transform 300ms;
+}
+
+.page-exit {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.page-exit-active {
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: opacity 300ms, transform 300ms;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  main {
+    padding-top: 16px;
+    min-height: calc(100vh - 60px);
+  }
+  
+  .App {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  main {
+    padding-top: 12px;
+    min-height: calc(100vh - 56px);
+  }
+  
+  .App {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 360px) {
+  main {
+    padding-top: 8px;
+    min-height: calc(100vh - 52px);
+  }
+  
+  .App {
+    font-size: 12px;
+  }
+}
+
+/* Touch-friendly interactions for mobile */
+@media (hover: none) and (pointer: coarse) {
+  button, .nav-link, .choice-btn {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  .btn {
+    min-height: 48px;
+  }
+  
+  input, select, textarea {
+    min-height: 44px;
+  }
+}
+
+/* Landscape orientation adjustments */
+@media (max-height: 500px) and (orientation: landscape) {
+  .coin-flip-game {
+    padding: 8px;
+  }
+  
+  .wallet-section {
+    margin-bottom: 16px;
+    padding: 10px;
+  }
+  
+  .bet-section {
+    margin-top: 12px;
+    padding: 16px;
+  }
+  
+  .controls {
+    gap: 12px;
+  }
+}
